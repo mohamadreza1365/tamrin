@@ -1,0 +1,719 @@
+
+*{
+    margin: 0;
+}
+
+.header {
+    height: 250px;
+    width: 100%;
+    background: rgb(30, 19, 1);
+    color: rgb(255, 255, 255);
+    position: relative;
+    /* border:solid rgb(255, 255, 255); */
+}
+
+.header h1 {
+    position: absolute;
+    top: 31%;
+    right: 60%;
+    font-size: 52px;
+}
+.img_header{
+    position: absolute;
+    top: 26%;
+    right: 82%;
+    width: 80px;
+    height: 80px;
+}
+
+.main{
+    background: rgb(30, 19, 1);
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    height: 1200px;
+
+
+
+}
+
+.main-div {
+    width: 100%;
+    height:400px;
+    color: white;
+
+}
+
+.img-main{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 60px;
+}
+
+.main-div{
+    line-height: 1.5rem;
+    font-size: 14px;
+    padding: 15px;
+    position: relative;
+}
+
+.main-divs{
+    background: rgb(48, 30, 1);
+    margin: 15px;
+    position: relative;
+    border-radius: 20px;
+}
+
+.p-main {
+        position: absolute;
+        top: 5%;
+        left: 27%;
+}
+
+.dollar {
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1 {
+        position: absolute;
+        top: 73%;
+        left: 35%;
+}
+
+.dollar1 {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1 {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2 {
+        position: absolute;
+        top: 142%;
+        left: 32%;
+}
+
+.dollar2 {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2 {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3 {
+        position: absolute;
+        top: 212%;
+        left: 20%;
+}
+
+.dollar3 {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3 {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.img-main1{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 350px;
+}
+.img-main2{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 650px;
+}
+.img-main3{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 950px;
+}
+
+
+
+
+/* -------------------------------------------------- ستون دوم ---------------------------------------------------------------- */
+
+.p-mainf{
+        position: absolute;
+        top: 5%;
+        left: 25%;
+}
+
+.dollarf{
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-mainf {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1f {
+        position: absolute;
+        top: 73%;
+        left: 25%;
+}
+
+.dollar1f {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1f {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2f {
+        position: absolute;
+        top: 142%;
+        left: 30%;
+}
+
+.dollar2f {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2f {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3f {
+        position: absolute;
+        top: 212%;
+        left: 37%;
+}
+
+.dollar3f {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3f {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+/* ---------------------------------------------------------------------------- ستون سوم ------------------------------------- */
+
+.p-maint{
+        position: absolute;
+        top: 5%;
+        left: 21%;
+}
+
+.dollart{
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-maint {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1t {
+        position: absolute;
+        top: 73%;
+        left: 16%;
+}
+
+.dollar1t {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1t {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2t {
+        position: absolute;
+        top: 142%;
+        left: 28%;
+}
+
+.dollar2t {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2t {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3t {
+        position: absolute;
+        top: 212%;
+        left: 27%;
+}
+
+.dollar3t {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3t {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+/* ------------------------------------------------------------ ستون چهارم ----------------------------------------------------------------- */
+
+.p-maing {
+        position: absolute;
+        top: 5%;
+        left: 25%;
+}
+
+.dollarg {
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-maing {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1g {
+        position: absolute;
+        top: 73%;
+        left: 32%;
+}
+
+.dollar1g {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1g {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2g {
+        position: absolute;
+        top: 142%;
+        left: 28%;
+}
+
+.dollar2g {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2g {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3g {
+        position: absolute;
+        top: 212%;
+        left: 16%;
+}
+
+.dollar3g {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3g {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.img-main1g{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 350px;
+}
+.img-main2g{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 650px;
+}
+.img-main3g{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 950px;
+}
+
+/* ------------------------------------------------ ستون پنجم ------------------------------------------------ */
+
+.p-mainc {
+        position: absolute;
+        top: 5%;
+        left: 11%;
+}
+
+.dollarc {
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-mainc {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1c {
+        position: absolute;
+        top: 73%;
+        left: 21%;
+}
+
+.dollar1c {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1c {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2c {
+        position: absolute;
+        top: 142%;
+        left: 20%;
+}
+
+.dollar2c {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2c {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3c {
+        position: absolute;
+        top: 212%;
+        left: 23%;
+}
+
+.dollar3c {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3c {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.img-main1c{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 350px;
+}
+.img-main2c{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 650px;
+}
+.img-main3c{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 950px;
+}
+/* ------------------------------------------------ ستون ششم ------------------------------------------------ */
+
+.p-maind {
+        position: absolute;
+        top: 5%;
+        left: 32%;
+}
+
+.dollard{
+    position: absolute;
+    top: 230px;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-maind {
+    position: absolute;
+    top: 230px;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.p-main1d {
+        position: absolute;
+        top: 73%;
+        left: 26%;
+}
+
+.dollar1d {
+    position: absolute;
+    top: 120%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main1d {
+    position: absolute;
+    top: 120%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main2d {
+        position: absolute;
+        top: 142%;
+        left: 27%;
+}
+
+.dollar2d {
+    position: absolute;
+    top: 190%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main2d {
+    position: absolute;
+    top: 190%;
+    left: 125px;
+    font-size: 24px;
+}
+
+.p-main3d {
+        position: absolute;
+        top: 212%;
+        left: 28%;
+}
+
+.dollar3d {
+    position: absolute;
+    top: 260%;
+    left: 100px;
+    width: 25px;
+    height: 25px;
+    filter: brightness(0) invert(1);
+}
+.h-main3d {
+    position: absolute;
+    top: 260%;
+    left: 125px;
+    font-size: 24px;
+}
+
+
+.img-main1d{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 350px;
+}
+.img-main2d{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 650px;
+}
+.img-main3d{
+    position: absolute;
+    left: 44px;
+    width: 200px;
+    height: 150px;
+    display: block;
+    border-radius: 20px;
+    top: 950px;
+}
+
+.home_icon {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 10px;
+}
+
+#menu{
+    position: absolute;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    left: 1500px;
+}

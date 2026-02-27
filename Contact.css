@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+}
+.contact{
+    position: relative;
+    background:  blanchedalmond;
+    width: 100%;
+    height: 80px;
+    color: rgb(89, 53, 17); 
+    border: solid white 2px;
+}
+
+.contact a{
+    text-decoration:none;
+}
+
+#coffee{
+    position: absolute;
+    left: 20%;
+    bottom: 20px;
+}
+
+#img-contact{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    left: 17%;
+    bottom: 21px;
+
+}
+/* --------------------------------------------------------------- */
+.dokme1{
+    position: absolute;
+    top: 35%;
+    left: 60%;
+    color: rgb(0, 0, 0) ;
+    width: 50px;
+    height: 17px;
+    padding: 5px;
+
+}
+
+.dokme1:hover{
+    border-radius: 5px;
+    border: solid white 2px;
+    background:  #B57A4B;
+}
+/* --------------------------------------------------------------- */
+.dokme2{
+    position: absolute;
+    top: 35%;
+    left: 64%;
+    color: rgb(0, 0, 0) ;
+    width: 50px;
+    height: 17px;
+    padding: 5px;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.dokme2:hover{
+    border-radius: 5px;
+    border: solid white 2px;
+    background:  #B57A4B;
+}
+/* --------------------------------------------------------------- */
+.dokme3{
+    position: absolute;
+    top: 35%;
+    left: 68%;
+    color: rgb(0, 0, 0) ;
+    width: 50px;
+    height: 17px;
+    padding: 5px;
+    justify-content: center;
+    text-align: center;
+
+
+}
+
+.dokme3:hover{
+    border-radius: 5px;
+    border: solid white 2px;
+    background:  #B57A4B;
+}
+/* --------------------------------------------------------------- */
+.dokme4{
+    position: absolute;
+    top: 35%;
+    left: 72%;
+    color: rgb(0, 0, 0) ;
+    width: 50px;
+    height: 17px;
+    padding: 5px;
+
+}
+
+.dokme4:hover{
+    border-radius: 5px;
+    border: solid white 2px;
+    background:  #B57A4B;
+}
+/* --------------------------------------------------------------- */
+.dokme5{
+    position: absolute;
+    top: 35%;
+    left: 76%;
+    color: rgb(0, 0, 0) ;
+    width: 50px;
+    height: 17px;
+    padding: 5px;
+
+}
+
+.dokme5:hover{
+    border-radius: 5px;
+    border: solid white 2px;
+    background:  #B57A4B;
+}
+
+/* --------------------------------------------------------------- */
+
+.contact-main{
+    position: relative;
+    background:  blanchedalmond;
+    /* width: 100%;
+    height: 80px; */
+    color: rgb(89, 53, 17); 
+    width: 100%;
+    height:846px;
+}
+
+#contact-main{
+    position: absolute;
+    top: 10%;
+    left: 22%;
+    font-size: 58px;
+}
+/* ------------------------------------------------- */
+#user-name{
+    position: absolute;
+    border: solid 1px white;
+    outline: none;
+    border-radius: 3px;
+    width: 360px;
+    height: 35px;
+    top:25% ;
+    left: 22%;
+}
+
+#h1-username{
+    position: absolute;
+    top:20% ;
+    left: 22%;  
+        font-size: 30px;  
+}
+/* ------------------------------------------------- */
+#user-email{
+    position: absolute;
+    border: solid 1px white;
+    outline: none;
+    border-radius: 3px;
+    width: 360px;
+    height: 35px;
+    top:38% ;
+    left: 22%;
+}
+
+#h1-email{
+    position: absolute;
+    top:33% ;
+    left: 22%;    
+    font-size: 30px;
+}
+/* ------------------------------------------------- */
+#user-textarea{
+    position: absolute;
+    border: solid 1px white;
+    outline: none;
+    border-radius: 3px;
+    width: 360px;
+    height: 180px;
+    top:51% ;
+    left: 22%;
+    resize: none;
+}
+
+#h1-textarea{
+    position: absolute;
+    top:46% ;
+    left: 22%;   
+    font-size: 30px; 
+}
+
+#send-message{
+    position: absolute;
+    top:75% ;
+    left: 22%;   
+    font-size: 24px; 
+    border-radius: 8px;
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    padding-top: 10px;
+    background:  #4f2c11;
+    color: white;
+}
+
+#send-message:hover{
+    background:  #925b2e;
+    cursor: pointer;
+}
+
+#Address{
+    position: absolute;
+    top: 20% ;
+    left: 50%;   
+    font-size: 30px; 
+    
+    
+}
+#Address1{
+    position: absolute;
+    top: 26% ;
+    left: 56.3%;   
+    font-size: 25px; 
+
+    
+}
+#Address2{
+    position: absolute;
+    top: 31% ;
+    left: 50%;   
+    font-size: 25px; 
+
+    
+}
+
+#call11{
+    position: absolute;
+    top: 37%;
+    left: 50%;
+    width: 35px;
+    height: 35px;
+}
+#call22{
+    position: absolute;
+    top: 43%;
+    left: 50%;
+    width: 35px;
+    height: 35px;
+}
+
+#call1{
+    position: absolute;
+    top: 37%;
+    left: 53%;
+}
+#call2{
+    position: absolute;
+    top: 43%;
+    left: 53%;
+}
+
+#location{
+    position: absolute;
+    top: 49%;
+    left: 50%;
+    height: 300px;
+    width: 400px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
